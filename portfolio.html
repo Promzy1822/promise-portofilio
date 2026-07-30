@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ugwuani Promise Kelechi — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0F1417;
+    --bg-raised:#161D21;
+    --text:#E7ECEE;
+    --text-dim:#8FA0A8;
+    --accent:#2DD4BF;
+    --accent-dim:#1B7A6F;
+    --rule:#232C31;
+    --mono: 'IBM Plex Mono', monospace;
+    --sans: 'IBM Plex Sans', sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.6;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  ::selection{background:var(--accent-dim); color:#fff;}
+
+  .wrap{max-width:720px; margin:0 auto; padding:0 24px;}
+
+  header{
+    padding:80px 0 40px;
+    border-bottom:1px solid var(--rule);
+  }
+  .prompt{
+    font-family:var(--mono);
+    color:var(--accent);
+    font-size:14px;
+    margin-bottom:14px;
+  }
+  .prompt .cursor{
+    display:inline-block;
+    width:8px; height:14px;
+    background:var(--accent);
+    margin-left:2px;
+    animation:blink 1.1s step-end infinite;
+    vertical-align:-2px;
+  }
+  @keyframes blink{50%{opacity:0;}}
+  h1{
+    font-family:var(--mono);
+    font-size:clamp(28px,5vw,42px);
+    font-weight:600;
+    margin:0 0 12px;
+    letter-spacing:-0.02em;
+  }
+  .role{
+    color:var(--text-dim);
+    font-size:16px;
+    margin:0 0 24px;
+  }
+  .summary{
+    max-width:60ch;
+    color:var(--text);
+    font-size:15px;
+  }
+  .contact-row{
+    margin-top:24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--text-dim);
+  }
+  .contact-row a{color:var(--text-dim);}
+  .contact-row a:hover{color:var(--accent);}
+
+  section{
+    padding:48px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--accent);
+    text-transform:uppercase;
+    letter-spacing:0.12em;
+    margin:0 0 20px;
+  }
+
+  .entry{
+    margin-bottom:28px;
+  }
+  .entry:last-child{margin-bottom:0;}
+  .entry-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:4px 16px;
+  }
+  .entry-title{font-weight:600; font-size:16px;}
+  .entry-sub{color:var(--text-dim); font-size:14px;}
+  .entry-date{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--text-dim);
+    white-space:nowrap;
+  }
+  .entry p{
+    margin:8px 0 0;
+    color:var(--text-dim);
+    font-size:14.5px;
+    max-width:64ch;
+  }
+
+  .project-card{
+    background:var(--bg-raised);
+    border:1px solid var(--rule);
+    border-radius:6px;
+    padding:20px 22px;
+  }
+  .project-card h3{margin:0 0 6px; font-size:17px;}
+  .project-card p{margin:0 0 12px; color:var(--text-dim); font-size:14.5px;}
+  .project-links{font-family:var(--mono); font-size:13px;}
+  .project-links span{color:var(--text-dim); margin:0 8px;}
+
+  .tag-group{margin-bottom:18px;}
+  .tag-group:last-child{margin-bottom:0;}
+  .tag-label{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--text-dim);
+    margin-bottom:8px;
+  }
+  .tags{display:flex; flex-wrap:wrap; gap:8px;}
+  .tag{
+    font-family:var(--mono);
+    font-size:12.5px;
+    color:var(--text);
+    background:var(--bg-raised);
+    border:1px solid var(--rule);
+    padding:4px 10px;
+    border-radius:4px;
+  }
+
+  .cert-list{list-style:none; padding:0; margin:0;}
+  .cert-list li{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+    font-size:14.5px;
+  }
+  .cert-list li:last-child{border-bottom:none;}
+  .cert-status{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+
+  footer{
+    padding:40px 0 80px;
+    color:var(--text-dim);
+    font-family:var(--mono);
+    font-size:13px;
+  }
+
+  @media (max-width:600px){
+    header{padding:56px 0 32px;}
+    section{padding:36px 0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="prompt">$ whoami<span class="cursor"></span></div>
+    <h1>Ugwuani Promise Kelechi</h1>
+    <p class="role">Software Engineer — University of Benin</p>
+    <p class="summary">
+      Computer Science student who builds full products end-to-end, from a phone —
+      most recently Companion, an AI-powered learning platform used across all 14 JAMB
+      subjects. Comfortable across the stack with Next.js, TypeScript, and Supabase,
+      backed by a working grasp of security fundamentals from the 3MTT fellowship and
+      Google Cybersecurity Professional Certificate.
+    </p>
+    <div class="contact-row">
+      <a href="mailto:promiseani135@gmail.com">promiseani135@gmail.com</a>
+      <span>Benin City, Edo State, Nigeria</span>
+      <a href="https://github.com/Promzy1822" target="_blank" rel="noopener">github.com/Promzy1822</a>
+    </div>
+  </header>
+
+  <section id="project">
+    <p class="eyebrow">Flagship Project</p>
+    <div class="project-card">
+      <h3>Companion</h3>
+      <p>
+        An AI-powered JAMB exam preparation web app, built from scratch after running into
+        unreliable prep resources firsthand. Covers all 14 JAMB subjects, built entirely on
+        a phone using Termux and Acode.
+      </p>
+      <div class="project-links">
+        <a href="https://companion-eta.vercel.app" target="_blank" rel="noopener">Live app</a>
+        <span>·</span>
+        <a href="https://github.com/Promzy1822" target="_blank" rel="noopener">Source on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <p class="eyebrow">Experience</p>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Computer Specialist &amp; IT Support Technician</span>
+        <span class="entry-date">Jan 2023 — Present</span>
+      </div>
+      <div class="entry-sub">Self-Employed / Community IT Services, Benin City</div>
+      <p>
+        Diagnosed and resolved hardware and software faults across desktops, laptops, and
+        mobile devices. Handled OS installation, system configuration, LAN setup, and
+        network configuration, plus data recovery and routine maintenance for individuals
+        and small organisations.
+      </p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">IT Support Volunteer — Church Technology Coordinator</span>
+        <span class="entry-date">Jan 2024 — Present</span>
+      </div>
+      <div class="entry-sub">Deeper Life Bible Church, Urubi Group / Bini Region</div>
+      <p>
+        Designed and deployed a web-based weekly reporting system for district coordinators
+        using Next.js and Supabase. Manages digital records across multiple districts and
+        trains church officers on the platform.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <p class="eyebrow">Skills</p>
+
+    <div class="tag-group">
+      <div class="tag-label">Development</div>
+      <div class="tags">
+        <span class="tag">Git</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Python</span>
+      </div>
+    </div>
+
+    <div class="tag-group">
+      <div class="tag-label">IT Operations</div>
+      <div class="tags">
+        <span class="tag">Hardware/Software Troubleshooting</span>
+        <span class="tag">OS Installation (Windows/Linux)</span>
+        <span class="tag">LAN Setup</span>
+        <span class="tag">Data Recovery</span>
+      </div>
+    </div>
+
+    <div class="tag-group">
+      <div class="tag-label">Security (Additional)</div>
+      <div class="tags">
+        <span class="tag">Threat Analysis</span>
+        <span class="tag">Vulnerability Assessment</span>
+        <span class="tag">Risk Management</span>
+        <span class="tag">Incident Response</span>
+        <span class="tag">Network Security</span>
+        <span class="tag">SIEM</span>
+        <span class="tag">IDS/IPS</span>
+        <span class="tag">NIST Framework</span>
+        <span class="tag">CIA Triad</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <p class="eyebrow">Education</p>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">B.Sc. Computer Science — Cybersecurity</span>
+        <span class="entry-date">Nov 2024 — Present</span>
+      </div>
+      <div class="entry-sub">University of Benin, Benin City, Edo State</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">West African Senior School Certificate (WASSCE)</span>
+        <span class="entry-date">Sep 2018 — Jul 2023</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <p class="eyebrow">Certifications</p>
+    <ul class="cert-list">
+      <li>
+        <span>Google Cybersecurity Professional Certificate</span>
+        <span class="cert-status">In Progress</span>
+      </li>
+      <li>
+        <span>3MTT — Three Million Technical Talent Programme</span>
+        <span class="cert-status">In Progress</span>
+      </li>
+      <li>
+        <span>Digital Literacy Certificate</span>
+        <span class="cert-status">Issued 2023</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    $ echo "Thanks for stopping by" — reach out via email or GitHub above.
+  </footer>
+
+</div>
+
+</body>
+</html>
