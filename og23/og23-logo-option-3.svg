@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 110" role="img" aria-label="OG23 logo option 3">
-  <title>OG23 option 3, shield badge</title>
-  <path d="M100 4 L188 24 V58 C188 84 150 100 100 108 C50 100 12 84 12 58 V24 Z" fill="#123528"/>
-  <path d="M100 4 L188 24 V58 C188 84 150 100 100 108 C50 100 12 84 12 58 V24 Z" fill="none" stroke="#d9b45b" stroke-width="5"/>
-  <text x="100" y="62" text-anchor="middle" font-family="Oswald, 'Arial Narrow', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="2" fill="#f5efdd">OG<tspan fill="#d9b45b">23</tspan></text>
-  <path d="M52 78 H148" stroke="#d9b45b" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="100" cy="78" r="5" fill="#123528" stroke="#d9b45b" stroke-width="3"/>
-</svg>
