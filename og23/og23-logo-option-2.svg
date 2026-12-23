@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 96" role="img" aria-label="OG23 logo option 2">
+  <title>OG23 option 2, wordmark with road line</title>
+  <text x="8" y="52" font-family="Oswald, 'Arial Narrow', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2" fill="#171a1d">OG<tspan fill="#c47f0a">23</tspan></text>
+  <path d="M8 74 C 70 58, 150 88, 252 64" fill="none" stroke="#171a1d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M8 74 C 70 58, 150 88, 252 64" fill="none" stroke="#f2a81d" stroke-width="3" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <circle cx="252" cy="64" r="6" fill="#c47f0a"/>
+</svg>

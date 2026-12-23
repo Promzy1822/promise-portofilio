@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OG23 — Car Import and Sales, Benin City</title>
+<meta name="description" content="OG23 imports cars to Nigeria and sells inspected foreign used and Nigerian used cars in Benin City. Browse stock, estimate import cost, request a car on WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 96'%3E%3Crect x='4' y='4' width='232' height='88' rx='14' fill='%23171a1d'/%3E%3Crect x='4' y='4' width='232' height='88' rx='14' fill='none' stroke='%23f2a81d' stroke-width='6'/%3E%3Ctext x='120' y='62' text-anchor='middle' font-family='Arial' font-size='48' font-weight='700' fill='%23f7f3ea'%3EOG%3Ctspan fill='%23f2a81d'%3E23%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171a1d;--ink2:#22272c;--cream:#f7f3ea;--paper:#fffdf7;--amber:#f2a81d;--amber-d:#9a6503;--muted:#4c565e;--line:#ddd5c3;--green:#175c3a;--red:#9c2b1b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:'Source Sans 3',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px}
+h1,h2,h3,.disp{font-family:Oswald,'Arial Narrow',Arial,sans-serif;letter-spacing:.02em;line-height:1.12;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.num{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
+a{color:var(--amber-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:8px;border:2px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-amber{background:var(--amber);color:#171a1d}.btn-amber:hover{background:#ffb733}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-ghost{background:transparent;color:var(--cream);border-color:#8a9299}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+header{position:sticky;top:0;z-index:40;background:var(--ink);color:var(--cream)}
+.nav{display:flex;align-items:center;gap:16px;padding:10px 0;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;text-decoration:none}
+.logo svg{height:42px;width:auto;display:block}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav nav a{color:var(--cream);text-decoration:none;padding:10px 10px;font-weight:600}
+.nav nav a:hover{color:var(--amber)}
+.nav .call{background:var(--amber);color:#171a1d;border-radius:8px;padding:10px 14px;font-weight:700;text-decoration:none}
+.hero{background:var(--ink);color:var(--cream);padding:44px 0 52px}
+.hero-grid{display:grid;gap:32px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.hero .logo-big svg{height:74px;width:auto}
+.hero h1{font-size:2.6rem;text-transform:uppercase;margin:18px 0 14px}
+.hero h1 .a{color:var(--amber)}
+.hero p.lead{font-size:1.18rem;color:#d8dde1;max-width:56ch;margin:0 0 24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:560px}
+.stat{background:var(--ink2);border-radius:10px;padding:14px}
+.stat b{display:block;font-family:Oswald,sans-serif;font-size:1.5rem;color:var(--amber)}
+.stat span{color:#c9d0d6;font-size:.92rem}
+.spot{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px}
+.spot .tag{display:inline-block;background:var(--ink);color:var(--amber);font-weight:700;padding:4px 10px;border-radius:6px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.spot h2{font-size:1.9rem;margin:12px 0 4px}
+.spot .price{font-size:1.6rem;font-weight:700;color:var(--amber-d)}
+.spec-row{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);margin:10px 0 16px}
+.car-art{background:#ece4d2;border-radius:10px;padding:18px 12px 8px;margin:14px 0}
+.car-art svg{width:100%;height:auto;display:block}
+section{padding:52px 0}
+section.alt{background:var(--paper)}
+h2.sec{font-size:2rem;text-transform:uppercase;margin-bottom:8px}
+p.sub{color:var(--muted);max-width:68ch;margin:0 0 26px;font-size:1.05rem}
+.filters{display:grid;gap:12px;background:var(--ink);color:var(--cream);border-radius:14px;padding:18px;margin-bottom:24px}
+@media(min-width:860px){.filters{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.filters label{font-weight:700;display:block;margin-bottom:6px}
+.filters input,.filters select{width:100%;min-height:48px;border-radius:8px;border:1px solid #4a535b;background:#fff;color:var(--ink);padding:10px 12px;font-size:1rem;font-family:inherit}
+.count{color:var(--muted);margin:0 0 16px;font-weight:600}
+.grid{display:grid;gap:18px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+.card .car-art{margin:0 0 14px}
+.chip{display:inline-block;font-size:.82rem;font-weight:700;padding:3px 9px;border-radius:6px;text-transform:uppercase;letter-spacing:.05em}
+.chip-foreign{background:#fdeecb;color:#7a5202}.chip-nigerian{background:#e2ecdf;color:#175c3a}
+.chip-transit{background:#f9ded6;color:#9c2b1b}.chip-import{background:#e3e8ee;color:#2c4356}
+.card h3{font-size:1.35rem;margin:10px 0 2px}
+.card .meta{color:var(--muted);margin:0 0 8px}
+.card .price{font-size:1.35rem;font-weight:700;margin:auto 0 12px;padding-top:8px}
+.card .row{display:flex;gap:10px}.card .row .btn{flex:1;padding:12px 8px}
+.empty{background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--muted)}
+.cols{display:grid;gap:20px}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel.dark{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.panel.dark p,.panel.dark li{color:#d8dde1}
+.panel h3{font-size:1.5rem;text-transform:uppercase;margin-bottom:10px}
+.field{margin-bottom:14px}.field label{font-weight:700;display:block;margin-bottom:6px}
+.field input,.field select{width:100%;min-height:48px;border:1px solid #b9b09a;border-radius:8px;padding:10px 12px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
+.result{background:#fdeecb;border-radius:10px;padding:16px;margin-top:16px}
+.result b.big{font-size:1.4rem}
+.result table{width:100%;border-collapse:collapse;margin-top:8px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:700}
+.note{font-size:.93rem;color:var(--muted)}
+.timeline{display:grid;gap:0;max-width:820px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:0 0 26px;position:relative}
+.step:before{content:"";position:absolute;left:25px;top:52px;bottom:0;width:3px;background:var(--line)}
+.step:last-child:before{display:none}
+.step .n{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--amber);font-family:Oswald,sans-serif;font-size:1.3rem;font-weight:700;display:flex;align-items:center;justify-content:center;z-index:1}
+.step h3{font-size:1.3rem;margin:8px 0 4px}.step p{margin:0;color:var(--muted);max-width:64ch}
+.step .pay{font-weight:700;color:var(--ink)}
+.delivered{display:grid;gap:16px}
+@media(min-width:860px){.delivered{grid-template-columns:repeat(3,1fr)}}
+.dcard{background:var(--ink);color:var(--cream);border-radius:14px;padding:20px}
+.dcard h3{color:var(--amber);font-size:1.3rem}
+.dcard p{color:#d8dde1;margin:6px 0 0}
+.quotes{display:grid;gap:16px}
+@media(min-width:860px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quote{background:var(--cream);border-radius:14px;padding:20px}
+.quote p{margin:0 0 12px}.quote b{display:block}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin-bottom:12px}
+summary{font-weight:700;font-size:1.08rem;padding:14px 0;cursor:pointer;min-height:48px}
+details p{color:var(--muted);margin:0 0 16px}
+.map{background:#e7dfca;border:2px dashed #b9b09a;border-radius:14px;min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:24px;font-weight:600}
+footer{background:var(--ink);color:#c9d0d6;padding:44px 0 110px}
+footer .logo svg{height:56px}
+.fgrid{display:grid;gap:26px;margin-top:22px}
+@media(min-width:860px){.fgrid{grid-template-columns:1.2fr 1fr 1fr}}
+footer h3{color:var(--cream);text-transform:uppercase;font-size:1.15rem;margin-bottom:10px}
+footer a{color:var(--amber)}
+.legal{margin-top:30px;padding-top:18px;border-top:1px solid #333a40;font-size:.95rem}
+.sticky-wa{position:fixed;right:16px;bottom:16px;z-index:50;background:#128c4b;color:#fff;text-decoration:none;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.28);min-height:52px;display:inline-flex;align-items:center}
+dialog{border:none;border-radius:16px;padding:0;max-width:min(620px,92vw);width:100%}
+dialog::backdrop{background:rgba(10,12,14,.62)}
+.modal{padding:24px;background:var(--paper)}
+.modal h3{font-size:1.8rem}
+.modal table{width:100%;border-collapse:collapse;margin:14px 0}
+.modal td{padding:8px 0;border-bottom:1px solid var(--line)}
+.modal td:first-child{color:var(--muted);width:42%}
+.modal .row{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="OG23 home">
+      <svg viewBox="0 0 240 96" role="img" aria-label="OG23 logo"><rect x="4" y="4" width="232" height="88" rx="14" fill="#171a1d"/><rect x="4" y="4" width="232" height="88" rx="14" fill="none" stroke="#f2a81d" stroke-width="5"/><circle cx="20" cy="20" r="4" fill="#f2a81d"/><circle cx="220" cy="20" r="4" fill="#f2a81d"/><text x="120" y="58" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="3" fill="#f7f3ea">OG<tspan fill="#f2a81d">23</tspan></text><g fill="#f2a81d"><rect x="52" y="72" width="26" height="6" rx="3"/><rect x="90" y="72" width="26" height="6" rx="3"/><rect x="128" y="72" width="26" height="6" rx="3"/><rect x="166" y="72" width="26" height="6" rx="3"/></g></svg>
+    </a>
+    <nav aria-label="Main">
+      <a href="#stock">Cars for sale</a><a href="#import">Import a car</a><a href="#estimator">Cost estimator</a><a href="#request">Request a car</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="call" href="tel:+2349032338603">Call 0903 233 8603</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="logo-big" aria-hidden="true"><svg viewBox="0 0 240 96"><rect x="4" y="4" width="232" height="88" rx="14" fill="#171a1d"/><rect x="4" y="4" width="232" height="88" rx="14" fill="none" stroke="#f2a81d" stroke-width="5"/><circle cx="20" cy="20" r="4" fill="#f2a81d"/><circle cx="220" cy="20" r="4" fill="#f2a81d"/><text x="120" y="58" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="3" fill="#f7f3ea">OG<tspan fill="#f2a81d">23</tspan></text><g fill="#f2a81d"><rect x="52" y="72" width="26" height="6" rx="3"/><rect x="90" y="72" width="26" height="6" rx="3"/><rect x="128" y="72" width="26" height="6" rx="3"/><rect x="166" y="72" width="26" height="6" rx="3"/></g></svg></span>
+      <h1>Import your car. <span class="a">Or buy one already here.</span></h1>
+      <p class="lead">OG23 brings cars in from abroad for buyers in Benin City and across Nigeria, and sells inspected cars already on ground. You see the car, the history and the full cost before you pay the balance.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber" href="#stock">See cars for sale</a>
+        <a class="btn btn-ghost" href="#request">Request an import</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b class="num">6 to 10</b><span>weeks, typical import time</span></div>
+        <div class="stat"><b class="num">VIN</b><span>history check on every import</span></div>
+        <div class="stat"><b class="num">36</b><span>states, delivery arranged</span></div>
+      </div>
+    </div>
+    <aside class="spot" aria-label="Featured car">
+      <span class="tag">Featured this week</span>
+      <div class="car-art" aria-hidden="true"><svg viewBox="0 0 320 110"><path d="M18 78 L44 52 Q92 44 122 26 Q132 18 158 18 L196 18 Q222 18 244 40 L292 52 Q306 56 306 70 L306 80 L282 80 A24 24 0 0 0 234 80 L104 80 A24 24 0 0 0 56 80 L18 80 Z" fill="#2c4356"/><path d="M128 34 Q138 26 158 26 L190 26 Q208 26 226 42 L132 42 Z" fill="#cfe0ea"/><circle cx="80" cy="80" r="17" fill="#171a1d"/><circle cx="80" cy="80" r="8" fill="#f2a81d"/><circle cx="258" cy="80" r="17" fill="#171a1d"/><circle cx="258" cy="80" r="8" fill="#f2a81d"/><rect x="14" y="94" width="292" height="5" rx="2" fill="#b9b09a"/></svg></div>
+      <h2>2019 Toyota Camry SE</h2>
+      <p class="price num">NGN 24,500,000</p>
+      <div class="spec-row"><span>Foreign used</span><span class="num">68,400 km</span><span>Automatic</span><span>Petrol</span><span>Benin City</span></div>
+      <a class="btn btn-dark" href="https://wa.me/2349032338603?text=Good%20day%20OG23%2C%20I%20want%20to%20inspect%20the%202019%20Toyota%20Camry%20SE%20at%20NGN%2024%2C500%2C000">Book an inspection</a>
+    </aside>
+  </div>
+</div>
+
+<section id="stock">
+  <div class="wrap">
+    <h2 class="sec">Cars for sale</h2>
+    <p class="sub">Stock changes fast. Foreign used means recently imported and not yet registered in Nigeria. In transit means the car is already on the water. Available to import means we buy that model for you abroad.</p>
+    <div class="filters">
+      <div><label for="q">Search by name</label><input id="q" type="search" placeholder="Camry, Lexus, RAV4..." autocomplete="off"></div>
+      <div><label for="cond">Condition</label><select id="cond"><option value="">All conditions</option><option>Foreign used</option><option>Nigerian used</option><option>In transit</option><option>Available to import</option></select></div>
+      <div><label for="budget">Budget</label><select id="budget"><option value="">Any budget</option><option value="0-10000000">Under NGN 10m</option><option value="10000000-20000000">NGN 10m to 20m</option><option value="20000000-35000000">NGN 20m to 35m</option><option value="35000000-999999999">NGN 35m and above</option></select></div>
+      <div><label for="sort">Sort</label><select id="sort"><option value="featured">Featured first</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="year">Newest year</option><option value="km">Lowest mileage</option></select></div>
+    </div>
+    <p class="count" id="count" role="status"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>No car matches that search yet. <a href="#request">Request it as an import</a> and we will source it.</div>
+  </div>
+</section>
+
+<section class="alt" id="estimator">
+  <div class="wrap">
+    <h2 class="sec">Work out your numbers</h2>
+    <p class="sub">Two quick calculators. Both give estimates for planning, not a final quote. Your written quote comes after we confirm the exact car, auction price and exchange rate.</p>
+    <div class="cols">
+      <div class="panel">
+        <h3>Import cost estimator</h3>
+        <div class="field"><label for="est-price">Car price abroad (USD)</label><input id="est-price" type="number" min="0" value="9000" inputmode="numeric"></div>
+        <div class="field"><label for="est-type">Car type, for clearing estimate</label><select id="est-type"><option value="saloon">Saloon, Corolla or Camry class</option><option value="suv">SUV, RAV4 or Highlander class</option><option value="luxury">Luxury, Lexus or Mercedes class</option></select></div>
+        <div class="field"><label for="est-rate">Exchange rate (NGN to 1 USD)</label><input id="est-rate" type="number" min="0" value="1550" inputmode="numeric"></div>
+        <button class="btn btn-dark" id="est-btn" type="button">Estimate my import cost</button>
+        <div class="result" id="est-out" aria-live="polite"></div>
+        <p class="note">Estimate only. Shipping, clearing duty and exchange rate move. We confirm every figure in writing before you deposit.</p>
+      </div>
+      <div class="panel">
+        <h3>Installment calculator</h3>
+        <div class="field"><label for="loan-price">Car price (NGN)</label><input id="loan-price" type="number" min="0" value="14500000" inputmode="numeric"></div>
+        <div class="field"><label for="loan-deposit">Your deposit (NGN)</label><input id="loan-deposit" type="number" min="0" value="5000000" inputmode="numeric"></div>
+        <div class="field"><label for="loan-months">Pay over</label><select id="loan-months"><option value="6">6 months</option><option value="12" selected>12 months</option><option value="18">18 months</option><option value="24">24 months</option></select></div>
+        <div class="field"><label for="loan-rate">Yearly interest rate (%)</label><input id="loan-rate" type="number" min="0" step="0.5" value="28" inputmode="decimal"></div>
+        <button class="btn btn-dark" id="loan-btn" type="button">Calculate monthly payment</button>
+        <div class="result" id="loan-out" aria-live="polite"></div>
+        <p class="note">For planning only. Finance is arranged through a lender and depends on their approval and terms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="import">
+  <div class="wrap">
+    <h2 class="sec">How importing with OG23 works</h2>
+    <p class="sub">Five stages, and you know what you pay at each one. No stage starts until you approve it.</p>
+    <div class="timeline">
+      <div class="step"><div class="n">1</div><div><h3>Choose your car</h3><p>Tell us the brand, model, year range and budget, or pick from cars we send you. We check the VIN history, accident record and mileage before anything is bought. <span class="pay">You pay: nothing yet.</span></p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>We inspect and buy</h3><p>We bid or buy abroad, then send you photos, video and the purchase receipt in your name. <span class="pay">You pay: the car price and our service fee, as agreed in writing.</span></p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Shipping to Lagos</h3><p>The car is loaded and shipped. You get the bill of lading and tracking updates while it is on the water, usually 4 to 7 weeks. <span class="pay">You pay: shipping, confirmed before loading.</span></p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Clearing at the port</h3><p>We handle customs duty and clearing, then send you the duty papers. <span class="pay">You pay: clearing cost, estimated in your quote and receipted.</span></p></div></div>
+      <div class="step"><div class="n">5</div><div><h3>Inspection and delivery</h3><p>Inspect the car yourself, or send your mechanic, in Benin City or Lagos. Delivery to other states is arranged. <span class="pay">You pay: any agreed balance, only after inspection.</span></p></div></div>
+    </div>
+    <div class="cols" style="margin-top:14px">
+      <div class="panel dark"><h3>Why buyers use OG23</h3><ul>
+        <li>Inspection before you pay the balance, every time</li>
+        <li>VIN and history check shared with you before purchase</li>
+        <li>Clearing handled end to end, duty papers in your name</li>
+        <li>Delivery arranged anywhere in Nigeria</li>
+        <li>Written quote before deposit, no surprise charges added later</li>
+      </ul></div>
+      <div class="panel"><h3>Recently delivered</h3>
+        <div class="delivered" style="grid-template-columns:1fr">
+          <p><b>2018 Toyota Highlander</b> — imported for a buyer in Benin City, cleared and delivered with duty papers.</p>
+          <p><b>2020 Honda Accord</b> — bought at auction, shipped to Lagos, delivered to Abuja.</p>
+          <p><b>2017 Lexus RX 350</b> — foreign used stock, inspected and sold in Benin City.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec">What buyers say</h2>
+    <p class="sub">Sample reviews for this demo site. A real OG23 site would carry reviews from real buyers, with their permission.</p>
+    <div class="quotes">
+      <div class="quote"><p>"They sent me the auction photos and the VIN report before I paid anything. The Camry arrived exactly as described."</p><b>Sample buyer, Benin City</b></div>
+      <div class="quote"><p>"Clearing was the part I feared. OG23 handled it and sent every receipt. I only showed up to inspect and drive home."</p><b>Sample buyer, Lagos</b></div>
+      <div class="quote"><p>"I compared three dealers. OG23 was the only one that put the full cost in writing first."</p><b>Sample buyer, Abuja</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="request">
+  <div class="wrap">
+    <h2 class="sec">Request a car</h2>
+    <p class="sub">Tell us what you want. The form opens WhatsApp with your request already typed, you just press send.</p>
+    <div class="cols">
+      <form class="panel" id="req-form">
+        <div class="field"><label for="r-brand">Brand</label><input id="r-brand" required placeholder="Toyota"></div>
+        <div class="field"><label for="r-model">Model</label><input id="r-model" required placeholder="Camry"></div>
+        <div class="field"><label for="r-years">Year range</label><input id="r-years" placeholder="2018 to 2021"></div>
+        <div class="field"><label for="r-budget">Total budget (NGN)</label><input id="r-budget" type="number" min="0" placeholder="20000000" inputmode="numeric"></div>
+        <div class="field"><label for="r-name">Your name</label><input id="r-name" required autocomplete="name"></div>
+        <div class="field"><label for="r-phone">Your phone number</label><input id="r-phone" type="tel" required autocomplete="tel" placeholder="0803 000 0000"></div>
+        <button class="btn btn-amber" type="submit">Send request on WhatsApp</button>
+      </form>
+      <div>
+        <div class="map">Map placeholder<br>OG23 yard, Benin City, Edo State<br>Exact address goes here on the live site</div>
+        <div class="panel" style="margin-top:16px"><h3>Visit or call</h3>
+          <p><b>Location:</b> Benin City, Edo State (demo address placeholder)</p>
+          <p><b>Hours:</b> Monday to Saturday, 8:00am to 6:00pm. Sunday, inspections by appointment.</p>
+          <p><b>Phone and WhatsApp:</b> <a href="tel:+2349032338603">0903 233 8603</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2 class="sec">Questions buyers ask</h2>
+    <p class="sub">Straight answers before you commit your money.</p>
+    <details><summary>How long does importing a car take?</summary><p>Typically 6 to 10 weeks from purchase abroad to delivery in Nigeria. Shipping alone is usually 4 to 7 weeks. We give you a timeline for your specific car before you deposit, and update you at every stage.</p></details>
+    <details><summary>How much deposit do I pay to start?</summary><p>You pay for the car itself once you have approved it and seen the history report, plus the agreed service fee. Shipping and clearing are paid at their stages, each confirmed in writing first. There is no single large deposit to a personal account without paperwork.</p></details>
+    <details><summary>Is clearing included in the price?</summary><p>For cars already in Nigeria, the listed price is the price, and we tell you whether duty papers are complete. For imports, your written quote separates car price, shipping and clearing estimate so you see the full landed cost.</p></details>
+    <details><summary>Can I inspect before paying the balance?</summary><p>Yes. Inspect the car yourself or bring your mechanic before the balance is paid. For imports, you also get photos, video and the VIN history report before the car is bought abroad.</p></details>
+    <details><summary>Do you deliver outside Benin City?</summary><p>Yes, delivery is arranged to Lagos, Abuja and other states. Cost depends on distance and is agreed before the car moves.</p></details>
+    <details><summary>Can I pay in installments?</summary><p>Installment plans run through a lender, subject to their approval. Use the calculator above for a rough monthly figure, then talk to us for the real terms.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="logo" aria-hidden="true"><svg viewBox="0 0 240 96"><rect x="4" y="4" width="232" height="88" rx="14" fill="#171a1d"/><rect x="4" y="4" width="232" height="88" rx="14" fill="none" stroke="#f2a81d" stroke-width="5"/><circle cx="20" cy="20" r="4" fill="#f2a81d"/><circle cx="220" cy="20" r="4" fill="#f2a81d"/><text x="120" y="58" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="3" fill="#f7f3ea">OG<tspan fill="#f2a81d">23</tspan></text><g fill="#f2a81d"><rect x="52" y="72" width="26" height="6" rx="3"/><rect x="90" y="72" width="26" height="6" rx="3"/><rect x="128" y="72" width="26" height="6" rx="3"/><rect x="166" y="72" width="26" height="6" rx="3"/></g></svg></span>
+    <div class="fgrid">
+      <div><h3>OG23 Car Import and Sales</h3><p>Imported and inspected cars for buyers in Benin City and across Nigeria. See the car, the history and the full cost before you pay the balance.</p></div>
+      <div><h3>Contact</h3><p>Benin City, Edo State<br>Phone and WhatsApp: <a href="https://wa.me/2349032338603">0903 233 8603</a><br><a href="tel:+2349032338603">Tap to call</a></p></div>
+      <div><h3>Opening hours</h3><p>Monday to Saturday: 8:00am to 6:00pm<br>Sunday: inspections by appointment</p></div>
+    </div>
+    <p class="legal">OG23 is a demo website built by Promise Ugwuani to show what a car import and sales site can look like. Cars, prices and reviews on this page are samples. Contact buttons reach Promise, the developer, on WhatsApp 0903 233 8603. Your dealership gets its own stock, photos, prices and number.</p>
+  </div>
+</footer>
+
+<a class="sticky-wa" href="https://wa.me/2349032338603?text=Good%20day%20OG23%2C%20I%20need%20a%20car">Chat on WhatsApp</a>
+
+<dialog id="car-modal" aria-labelledby="modal-title">
+  <div class="modal" id="modal-body"></div>
+</dialog>
+
+<script>
+var WA = "2349032338603";
+var CARS = [
+ {name:"Toyota Camry SE", year:2019, price:24500000, km:68400, gear:"Automatic", fuel:"Petrol", cond:"Foreign used", loc:"Benin City", colour:"#2c4356", body:"Sedan", engine:"2.5L 4-cylinder", drive:"Front-wheel drive", note:"Accident-free history report available. Duty papers complete, not yet registered in Nigeria."},
+ {name:"Toyota Corolla LE", year:2018, price:14800000, km:91200, gear:"Automatic", fuel:"Petrol", cond:"Foreign used", loc:"Benin City", colour:"#5b6770", body:"Sedan", engine:"1.8L 4-cylinder", drive:"Front-wheel drive", note:"The everyday car. Low fuel use, parts everywhere, clean interior."},
+ {name:"Toyota Highlander XLE", year:2018, price:36500000, km:104500, gear:"Automatic", fuel:"Petrol", cond:"In transit", loc:"Arriving Lagos", colour:"#3d4a3a", body:"SUV, 7 seats", engine:"3.5L V6", drive:"All-wheel drive", note:"On the water now. Reserve with a deposit and inspect on arrival before balance."},
+ {name:"Lexus RX 350", year:2017, price:38900000, km:88900, gear:"Automatic", fuel:"Petrol", cond:"Foreign used", loc:"Benin City", colour:"#6e5636", body:"SUV", engine:"3.5L V6", drive:"All-wheel drive", note:"Full option, leather interior, reverse camera, power tailgate."},
+ {name:"Honda Accord Sport", year:2020, price:27900000, km:57300, gear:"Automatic", fuel:"Petrol", cond:"Available to import", loc:"Import on request", colour:"#7a2e22", body:"Sedan", engine:"1.5L turbo", drive:"Front-wheel drive", note:"We source this model at auction. Price is the estimated landed cost, confirmed in writing."},
+ {name:"Mercedes-Benz C300", year:2016, price:26500000, km:98700, gear:"Automatic", fuel:"Petrol", cond:"Nigerian used", loc:"Benin City", colour:"#22272c", body:"Sedan", engine:"2.0L turbo", drive:"Rear-wheel drive", note:"Registered, neatly used by one owner. Bring your mechanic and scanner."},
+ {name:"Toyota RAV4 XLE", year:2019, price:31800000, km:74100, gear:"Automatic", fuel:"Petrol", cond:"Foreign used", loc:"Lagos", colour:"#31556b", body:"SUV", engine:"2.5L 4-cylinder", drive:"All-wheel drive", note:"High ground clearance for Nigerian roads, strong resale value."},
+ {name:"Ford Edge SEL", year:2017, price:19800000, km:110400, gear:"Automatic", fuel:"Petrol", cond:"Nigerian used", loc:"Benin City", colour:"#4c3a5e", body:"SUV", engine:"2.0L turbo", drive:"Front-wheel drive", note:"Big cabin, priced below the Toyota and Lexus equivalents."},
+ {name:"Toyota Corolla", year:2014, price:9200000, km:156000, gear:"Automatic", fuel:"Petrol", cond:"Nigerian used", loc:"Benin City", colour:"#7c7466", body:"Sedan", engine:"1.8L 4-cylinder", drive:"Front-wheel drive", note:"First-car budget pick. Engine and gearbox sound, AC chilling."}
+];
+function naira(n){ return "NGN " + n.toLocaleString("en-NG"); }
+function chipClass(c){ return {"Foreign used":"chip-foreign","Nigerian used":"chip-nigerian","In transit":"chip-transit","Available to import":"chip-import"}[c] || ""; }
+function carArt(colour){
+ return '<svg viewBox="0 0 320 110" aria-hidden="true"><path d="M18 78 L44 52 Q92 44 122 26 Q132 18 158 18 L196 18 Q222 18 244 40 L292 52 Q306 56 306 70 L306 80 L282 80 A24 24 0 0 0 234 80 L104 80 A24 24 0 0 0 56 80 L18 80 Z" fill="'+colour+'"/><path d="M128 34 Q138 26 158 26 L190 26 Q208 26 226 42 L132 42 Z" fill="#cfe0ea"/><circle cx="80" cy="80" r="17" fill="#171a1d"/><circle cx="80" cy="80" r="8" fill="#f2a81d"/><circle cx="258" cy="80" r="17" fill="#171a1d"/><circle cx="258" cy="80" r="8" fill="#f2a81d"/><rect x="14" y="94" width="292" height="5" rx="2" fill="#b9b09a"/></svg>';
+}
+function waLink(car){
+ var msg = "Good day OG23, I am interested in the " + car.year + " " + car.name + " at " + naira(car.price) + " (" + car.cond + "). Is it still available?";
+ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+}
+var grid = document.getElementById("grid"), countEl = document.getElementById("count"), emptyEl = document.getElementById("empty");
+function render(){
+ var q = document.getElementById("q").value.trim().toLowerCase();
+ var cond = document.getElementById("cond").value;
+ var budget = document.getElementById("budget").value;
+ var sort = document.getElementById("sort").value;
+ var list = CARS.filter(function(c){
+   if (q && (c.year + " " + c.name).toLowerCase().indexOf(q) === -1) return false;
+   if (cond && c.cond !== cond) return false;
+   if (budget){ var p = budget.split("-"); if (c.price < +p[0] || c.price > +p[1]) return false; }
+   return true;
+ });
+ if (sort === "low") list.sort(function(a,b){return a.price-b.price;});
+ if (sort === "high") list.sort(function(a,b){return b.price-a.price;});
+ if (sort === "year") list.sort(function(a,b){return b.year-a.year;});
+ if (sort === "km") list.sort(function(a,b){return a.km-b.km;});
+ countEl.textContent = list.length + (list.length === 1 ? " car" : " cars") + " shown";
+ emptyEl.hidden = list.length > 0;
+ grid.innerHTML = list.map(function(c){
+   var i = CARS.indexOf(c);
+   return '<article class="card"><div class="car-art">' + carArt(c.colour) + '</div>' +
+   '<span class="chip ' + chipClass(c.cond) + '">' + c.cond + '</span>' +
+   '<h3>' + c.year + ' ' + c.name + '</h3>' +
+   '<p class="meta"><span class="num">' + c.km.toLocaleString("en-NG") + ' km</span>, ' + c.gear + ', ' + c.fuel + '<br>' + c.loc + '</p>' +
+   '<p class="price num">' + naira(c.price) + '</p>' +
+   '<div class="row"><button class="btn btn-line" type="button" data-car="' + i + '">Full specs</button>' +
+   '<a class="btn btn-amber" href="' + waLink(c) + '">Ask on WhatsApp</a></div></article>';
+ }).join("");
+ var btns = grid.querySelectorAll("[data-car]");
+ for (var k = 0; k < btns.length; k++) btns[k].addEventListener("click", function(){ openCar(+this.getAttribute("data-car")); });
+}
+["q","cond","budget","sort"].forEach(function(id){
+ document.getElementById(id).addEventListener("input", render);
+ document.getElementById(id).addEventListener("change", render);
+});
+var modal = document.getElementById("car-modal");
+function openCar(i){
+ var c = CARS[i];
+ document.getElementById("modal-body").innerHTML =
+  '<div class="car-art">' + carArt(c.colour) + '</div>' +
+  '<span class="chip ' + chipClass(c.cond) + '">' + c.cond + '</span>' +
+  '<h3 id="modal-title">' + c.year + ' ' + c.name + '</h3>' +
+  '<p class="price num" style="font-size:1.5rem;font-weight:700">' + naira(c.price) + '</p>' +
+  '<table>' +
+  '<tr><td>Mileage</td><td class="num">' + c.km.toLocaleString("en-NG") + ' km</td></tr>' +
+  '<tr><td>Transmission</td><td>' + c.gear + '</td></tr>' +
+  '<tr><td>Fuel</td><td>' + c.fuel + '</td></tr>' +
+  '<tr><td>Body</td><td>' + c.body + '</td></tr>' +
+  '<tr><td>Engine</td><td>' + c.engine + '</td></tr>' +
+  '<tr><td>Drive</td><td>' + c.drive + '</td></tr>' +
+  '<tr><td>Location</td><td>' + c.loc + '</td></tr></table>' +
+  '<p>' + c.note + '</p>' +
+  '<div class="row"><a class="btn btn-amber" href="' + waLink(c) + '">Ask on WhatsApp</a>' +
+  '<a class="btn btn-line" href="tel:+2349032338603">Call 0903 233 8603</a>' +
+  '<button class="btn btn-line" type="button" id="modal-close">Close</button></div>';
+ modal.showModal();
+ document.getElementById("modal-close").addEventListener("click", function(){ modal.close(); });
+}
+modal.addEventListener("click", function(e){ if (e.target === modal) modal.close(); });
+render();
+
+function estimate(){
+ var usd = +document.getElementById("est-price").value || 0;
+ var rate = +document.getElementById("est-rate").value || 0;
+ var type = document.getElementById("est-type").value;
+ var ship = {saloon:1450, suv:1750, luxury:1950}[type];
+ var clear = {saloon:[2800000,3600000], suv:[4200000,5600000], luxury:[6500000,9000000]}[type];
+ var carNgn = usd * rate, shipNgn = ship * rate, fee = 600000;
+ var low = carNgn + shipNgn + clear[0] + fee, high = carNgn + shipNgn + clear[1] + fee;
+ document.getElementById("est-out").innerHTML =
+  '<span>Estimated landed cost</span><br><b class="big num">' + naira(Math.round(low)) + ' to ' + naira(Math.round(high)) + '</b>' +
+  '<table><tr><td>Car abroad</td><td class="num">' + naira(Math.round(carNgn)) + '</td></tr>' +
+  '<tr><td>Shipping estimate</td><td class="num">' + naira(Math.round(shipNgn)) + '</td></tr>' +
+  '<tr><td>Clearing estimate</td><td class="num">' + naira(clear[0]) + ' to ' + naira(clear[1]) + '</td></tr>' +
+  '<tr><td>Service fee</td><td class="num">' + naira(fee) + '</td></tr></table>';
+}
+document.getElementById("est-btn").addEventListener("click", estimate);
+estimate();
+
+function loan(){
+ var price = +document.getElementById("loan-price").value || 0;
+ var deposit = +document.getElementById("loan-deposit").value || 0;
+ var months = +document.getElementById("loan-months").value || 12;
+ var yearly = (+document.getElementById("loan-rate").value || 0) / 100;
+ var principal = Math.max(price - deposit, 0);
+ var r = yearly / 12;
+ var monthly = r > 0 ? principal * r / (1 - Math.pow(1 + r, -months)) : principal / months;
+ document.getElementById("loan-out").innerHTML =
+  '<span>Estimated monthly payment</span><br><b class="big num">' + naira(Math.round(monthly)) + ' / month</b>' +
+  '<table><tr><td>Amount financed</td><td class="num">' + naira(principal) + '</td></tr>' +
+  '<tr><td>Deposit</td><td class="num">' + naira(deposit) + '</td></tr>' +
+  '<tr><td>Total over ' + months + ' months</td><td class="num">' + naira(Math.round(deposit + monthly * months)) + '</td></tr></table>';
+}
+document.getElementById("loan-btn").addEventListener("click", loan);
+loan();
+
+document.getElementById("req-form").addEventListener("submit", function(e){
+ e.preventDefault();
+ var budget = document.getElementById("r-budget").value;
+ var lines = ["Good day OG23, I want to import a car.",
+  "Brand: " + document.getElementById("r-brand").value,
+  "Model: " + document.getElementById("r-model").value,
+  "Year range: " + (document.getElementById("r-years").value || "open"),
+  "Total budget: " + (budget ? naira(+budget) : "to discuss"),
+  "Name: " + document.getElementById("r-name").value,
+  "Phone: " + document.getElementById("r-phone").value];
+ window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+</script>
+</body>
+</html>

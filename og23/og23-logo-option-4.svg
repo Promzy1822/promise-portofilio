@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="OG23 logo option 4">
+  <title>OG23 option 4, steering wheel O</title>
+  <g fill="none" stroke="#171a1d" stroke-width="8">
+    <circle cx="50" cy="50" r="40"/>
+    <circle cx="50" cy="50" r="11" fill="#f2a81d" stroke="none"/>
+    <path d="M50 50 L18 34 M50 50 L82 34 M50 50 L50 88" stroke-width="7"/>
+  </g>
+  <text x="104" y="68" font-family="Oswald, 'Arial Narrow', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="2" fill="#171a1d">G<tspan fill="#c47f0a">23</tspan></text>
+</svg>
