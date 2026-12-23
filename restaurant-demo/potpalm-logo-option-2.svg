@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" role="img" aria-label="Pot and Palm logo option 2">
+  <rect width="480" height="160" fill="#faf3e3"/>
+  <circle cx="80" cy="80" r="62" fill="none" stroke="#173f2c" stroke-width="7"/>
+  <circle cx="80" cy="80" r="46" fill="none" stroke="#b07d1e" stroke-width="3"/>
+  <path d="M48 88a34 34 0 0 0 64 0z" fill="#173f2c"/>
+  <path d="M80 84c0-16-12-20-25-24 13-5 25 3 25 16 0-13 12-21 25-16-13 4-25 8-25 24z" fill="#7fb069"/>
+  <text x="162" y="82" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#173f2c">Pot and Palm</text>
+  <text x="164" y="116" font-family="Arial, sans-serif" font-size="19" letter-spacing="6" fill="#a83a24">KITCHEN, BENIN CITY</text>
+</svg>

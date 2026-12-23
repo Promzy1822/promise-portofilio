@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" role="img" aria-label="Pot and Palm logo option 3">
+  <rect width="480" height="160" fill="#faf3e3"/>
+  <text x="240" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#173f2c">Pot <tspan fill="#a83a24">and</tspan> Palm</text>
+  <path d="M70 104c60-22 120 14 170-6 50-20 110 16 170-6" fill="none" stroke="#7fb069" stroke-width="6" stroke-linecap="round"/>
+  <path d="M240 96c0-14-10-18-22-21 11-4 22 3 22 14 0-11 11-18 22-14-12 3-22 7-22 21z" fill="#1e5a3c"/>
+  <text x="240" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="8" fill="#47523f">KITCHEN</text>
+</svg>

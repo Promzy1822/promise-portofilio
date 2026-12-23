@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pot and Palm Kitchen, Benin City — Nigerian Food, Order on WhatsApp</title>
+<meta name="description" content="Pot and Palm Kitchen, Benin City. Jollof rice, amala and ewedu, pounded yam and egusi, suya, pepper soup and small chops. Order for delivery or pickup on WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23173f2c'/%3E%3Cpath d='M14 30h36l-4 16a6 6 0 0 1-6 5H24a6 6 0 0 1-6-5z' fill='%23b3402a'/%3E%3Cpath d='M32 28c0-8-6-10-12-12 6-2 12 2 12 8 0-6 6-10 12-8-6 2-12 4-12 12z' fill='%237fb069'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&family=Libre+Franklin:wght@400;600;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#173f2c; --green-2:#1e5a3c; --leaf:#7fb069;
+  --cream:#faf3e3; --paper:#fffaf0; --clay:#a83a24; --clay-dark:#8c2f1c;
+  --ink:#22271f; --muted:#47523f; --line:#ddd2b8; --gold:#b07d1e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55;font-size:16px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.12;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+a{color:var(--green-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:10px;border:2px solid transparent;font-weight:800;text-decoration:none;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-clay:hover{background:var(--clay-dark)}
+.btn-green{background:var(--green);color:var(--cream)}
+.btn-line{background:transparent;border-color:var(--green);color:var(--green)}
+.btn-cream{background:var(--cream);color:var(--green)}
+header{background:var(--green);color:var(--cream);position:sticky;top:0;z-index:40}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
+.brand svg{width:52px;height:52px;flex:none}
+.brand-name{font-family:"Source Serif 4",Georgia,serif;font-weight:800;font-size:1.25rem;line-height:1.05}
+.brand-sub{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#cfe0c8}
+nav.main{display:flex;gap:18px;flex-wrap:wrap}
+nav.main a{color:var(--cream);text-decoration:none;font-weight:600}
+nav.main a:hover{text-decoration:underline}
+@media(max-width:760px){nav.main{display:none}}
+.hero{background:var(--green);color:var(--cream);padding:44px 0 52px}
+.hero-grid{display:grid;gap:30px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.25fr .9fr;align-items:center}}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800}
+.hero h1 .accent{color:var(--leaf)}
+.hero p.lead{font-size:1.12rem;color:#e7eeda;max-width:54ch;margin:16px 0 24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px}
+.hero-facts div strong{display:block;font-family:"IBM Plex Mono",monospace;font-size:1.15rem;color:#fff}
+.hero-facts div span{color:#cfe0c8;font-size:.88rem}
+.special{background:var(--paper);color:var(--ink);border-radius:16px;padding:24px;border-top:8px solid var(--clay)}
+.special .tag{display:inline-block;background:var(--clay);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.special h2{font-size:1.7rem;margin:14px 0 8px}
+.special p{color:var(--muted);margin:0 0 14px}
+.special .price{font-family:"IBM Plex Mono",monospace;font-size:1.5rem;font-weight:700;color:var(--clay-dark)}
+.special .was{text-decoration:line-through;color:var(--muted);font-family:"IBM Plex Mono",monospace;margin-left:8px}
+.special .hours{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted)}
+section.block{padding:54px 0}
+section.block.alt{background:var(--paper)}
+h2.title{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;color:var(--green)}
+p.sub{color:var(--muted);max-width:62ch;margin:10px 0 26px}
+.menu-tools{display:grid;gap:14px;margin-bottom:20px}
+@media(min-width:760px){.menu-tools{grid-template-columns:1fr auto;align-items:center}}
+.searchbox{display:flex;gap:10px}
+.searchbox input{flex:1;min-height:48px;padding:12px 14px;border:2px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid var(--green);background:transparent;color:var(--green);font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem}
+.tab[aria-pressed="true"]{background:var(--green);color:var(--cream)}
+.menu-grid{display:grid;gap:16px}
+@media(min-width:640px){.menu-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.menu-grid{grid-template-columns:1fr 1fr 1fr}}
+.dish{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.dish-art{height:104px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.dish-art svg{width:96px;height:80px}
+.dish h3{font-size:1.22rem;color:var(--green)}
+.dish p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.dish-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.dish .price{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:1.12rem;color:var(--clay-dark)}
+.spice{font-size:.82rem;color:var(--muted);font-weight:600}
+.spice b{color:var(--clay);letter-spacing:2px}
+.pop{display:inline-block;background:#f3e2b3;color:#5f4303;font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:5px}
+.add-btn{min-height:46px;border:none;border-radius:9px;background:var(--green-2);color:#fff;font-weight:800;cursor:pointer;font-family:inherit;font-size:.98rem;padding:11px 16px;width:100%}
+.add-btn:hover{background:var(--green)}
+.empty-note{color:var(--muted);padding:22px;border:1px dashed var(--line);border-radius:12px;background:#fff}
+.split{display:grid;gap:26px}
+@media(min-width:880px){.split{grid-template-columns:1.1fr .9fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:1.4rem;color:var(--green);margin-bottom:8px}
+.card p{color:var(--muted)}
+.platter{background:var(--green);color:var(--cream);border-radius:16px;padding:28px}
+.platter h3{color:#fff;font-size:1.6rem}
+.platter p{color:#e7eeda}
+.platter ul{margin:14px 0;padding-left:20px;color:#e7eeda}
+.platter .price{font-family:"IBM Plex Mono",monospace;font-size:1.4rem;color:#ffd98a;font-weight:700}
+form .field{margin-bottom:14px}
+label{display:block;font-weight:700;margin-bottom:6px;color:var(--green)}
+input[type=text],input[type=tel],input[type=date],input[type=number],select,textarea{width:100%;min-height:48px;padding:12px 14px;border:2px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.radio-row{display:flex;gap:10px;flex-wrap:wrap}
+.radio-row label{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:10px;padding:11px 16px;cursor:pointer;background:#fff;margin:0}
+.radio-row input{width:20px;height:20px;accent-color:var(--green-2)}
+.cart-line{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart-line .name{font-weight:700;color:var(--green)}
+.cart-line .unit{color:var(--muted);font-size:.9rem}
+.qty{display:inline-flex;align-items:center;gap:10px}
+.qty button{width:38px;height:38px;border-radius:9px;border:2px solid var(--green);background:#fff;color:var(--green);font-size:1.1rem;font-weight:800;cursor:pointer}
+.qty output{font-family:"IBM Plex Mono",monospace;font-weight:700;min-width:22px;text-align:center}
+.line-total{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.remove{background:none;border:none;color:var(--clay-dark);font-weight:700;cursor:pointer;padding:6px 0;font-family:inherit;text-align:left}
+.totals{margin-top:16px;display:grid;gap:6px}
+.totals div{display:flex;justify-content:space-between}
+.totals .grand{font-size:1.2rem;font-weight:800;color:var(--green);border-top:2px solid var(--green);padding-top:10px;margin-top:6px}
+.totals .grand span:last-child{font-family:"IBM Plex Mono",monospace}
+.why-grid{display:grid;gap:16px}
+@media(min-width:820px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+.why{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.why h3{color:var(--green);font-size:1.2rem;margin-bottom:8px}
+.why p{color:var(--muted);margin:0}
+.quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.quote p{margin:0 0 12px;color:var(--ink)}
+.quote footer{color:var(--muted);font-size:.92rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:800;color:var(--green);cursor:pointer;min-height:32px}
+details p{color:var(--muted);margin:10px 0 4px}
+.mapbox{background:#e9e2c9;border:1px solid var(--line);border-radius:16px;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px;color:var(--muted)}
+.mapbox strong{color:var(--green);font-family:"Source Serif 4",Georgia,serif;font-size:1.3rem}
+footer.site{background:var(--green);color:#e7eeda;padding:44px 0 110px}
+footer.site a{color:#ffd98a}
+.footer-grid{display:grid;gap:26px}
+@media(min-width:820px){.footer-grid{grid-template-columns:1.2fr 1fr 1fr}}
+footer.site h3{color:#fff;margin-bottom:10px}
+.demo-note{border-top:1px solid #2c5a41;margin-top:30px;padding-top:20px;color:#cfe0c8;font-size:.94rem}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--green);color:var(--cream);padding:12px 18px;display:flex;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+.sticky-bar .summary{font-weight:700}
+.sticky-bar .summary span{font-family:"IBM Plex Mono",monospace;color:#ffd98a}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:92px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;max-width:92vw;text-align:center}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Pot and Palm Kitchen home">
+      <svg viewBox="0 0 64 64" role="img" aria-label="Pot and Palm logo option 1, clay pot with palm fronds"><rect width="64" height="64" rx="12" fill="#0f2e1f"/><path d="M14 32h36l-4 15a6 6 0 0 1-6 5H24a6 6 0 0 1-6-5z" fill="#c14a2e"/><rect x="12" y="28" width="40" height="5" rx="2.5" fill="#e8dcc0"/><path d="M32 27c0-9-7-11-14-13 7-3 14 2 14 9 0-7 7-12 14-9-7 2-14 4-14 13z" fill="#7fb069"/></svg>
+      <span><span class="brand-name">Pot and Palm</span><br><span class="brand-sub">Kitchen, Benin City</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#catering">Catering</a><a href="#order">Your order</a><a href="#visit">Visit us</a>
+    </nav>
+    <a class="btn btn-clay" href="tel:+2349032338603">Call to order</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Real Nigerian food, cooked fresh and <span class="accent">sent to your door</span></h1>
+      <p class="lead">Smoky jollof, soft amala with ewedu, pounded yam that stretches, suya off the grill. Pick your food from the menu, build your order, and send it to us on WhatsApp. No app to download, no account to open.</p>
+      <div class="hero-actions">
+        <a class="btn btn-clay" href="#menu">See the menu</a>
+        <a class="btn btn-cream" href="https://wa.me/2349032338603?text=Good%20day%20Pot%20and%20Palm%20Kitchen%2C%20I%20want%20to%20order%20food">Chat on WhatsApp</a>
+      </div>
+      <div class="hero-facts">
+        <div><strong>8am to 10pm</strong><span>Open every day</span></div>
+        <div><strong>30 to 50 min</strong><span>Typical delivery</span></div>
+        <div><strong>5 areas</strong><span>Delivery across Benin City</span></div>
+      </div>
+    </div>
+    <aside class="special" aria-label="Today's special">
+      <span class="tag">Today's special</span>
+      <h2>Party jollof with grilled chicken</h2>
+      <p>Firewood-style smoky jollof, grilled chicken, fried plantain and a cold zobo. Cooked in small batches from 12 noon until it finishes.</p>
+      <div><span class="price">₦4,500</span><span class="was">₦5,500</span></div>
+      <p style="margin-top:14px"><button class="btn btn-green" type="button" data-add="party-jollof">Add today's special</button></p>
+      <p class="hours">Kitchen hours: Monday to Sunday, 8:00am to 10:00pm. Last delivery order 9:30pm.</p>
+    </aside>
+  </div>
+</div>
+
+<section class="block" id="menu">
+  <div class="wrap">
+    <h2 class="title">The menu</h2>
+    <p class="sub">Prices are per portion. Tap Add on anything you want, then check your order below and send it on WhatsApp. Spice guide: one dot is mild, two is medium, three is proper pepper.</p>
+    <div class="menu-tools">
+      <div class="searchbox">
+        <input type="text" id="search" placeholder="Search the menu, try suya or egusi" aria-label="Search menu items">
+      </div>
+      <div class="tabs" role="group" aria-label="Menu categories" id="tabs"></div>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+    <p class="empty-note" id="menuEmpty" hidden>Nothing matches that search. Try a shorter word, or call us and ask, the pot may still have it.</p>
+  </div>
+</section>
+
+<section class="block alt" id="specials">
+  <div class="wrap">
+    <h2 class="title">Chef specials and weekend platters</h2>
+    <p class="sub">For family Sundays, office lunch and small gatherings at home. Order platters a day ahead so the grill is ready for you.</p>
+    <div class="split">
+      <div class="platter">
+        <h3>Weekend family platter</h3>
+        <p>Feeds four to five people, packed for pickup or delivery on Saturday and Sunday.</p>
+        <ul>
+          <li>Large tray of party jollof rice</li>
+          <li>Grilled chicken, four pieces</li>
+          <li>Asun and fried plantain</li>
+          <li>Moi moi, four wraps</li>
+          <li>One litre of zobo</li>
+        </ul>
+        <p class="price">₦28,000</p>
+        <p><button class="btn btn-cream" type="button" data-add="family-platter">Add the platter</button></p>
+      </div>
+      <div class="card">
+        <h3>Office lunch packs</h3>
+        <p>Ten or more lunch packs for your office, bank or site crew. Rice or swallow, protein and a drink in each pack, delivered before 1pm when you order by 9am.</p>
+        <p><strong>From ₦3,500 per pack.</strong> Tell us the headcount on WhatsApp and we will price the full order before you commit.</p>
+        <p><a class="btn btn-line" href="https://wa.me/2349032338603?text=Good%20day%20Pot%20and%20Palm%20Kitchen%2C%20I%20want%20office%20lunch%20packs">Ask about lunch packs</a></p>
+        <h3 style="margin-top:26px">Student plate, weekdays</h3>
+        <p>UNIBEN students with a valid ID get jollof or fried rice with beef and a drink for ₦2,200, Monday to Friday, 12 noon to 4pm, pickup only.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="order">
+  <div class="wrap">
+    <h2 class="title">Your order</h2>
+    <p class="sub">Check your food, choose delivery or pickup, then send the order to us on WhatsApp. We confirm the total and delivery time in the chat before you pay.</p>
+    <div class="split">
+      <div class="card">
+        <h3>Food in your order</h3>
+        <div id="cartLines"></div>
+        <p class="empty-note" id="cartEmpty">Your order is empty. Add something tasty from the menu above.</p>
+        <div class="totals" aria-live="polite">
+          <div><span>Subtotal</span><span id="subTotal">₦0</span></div>
+          <div><span>Delivery fee</span><span id="feeTotal">₦0</span></div>
+          <div class="grand"><span>Total to pay</span><span id="grandTotal">₦0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Delivery details</h3>
+        <form id="orderForm">
+          <div class="field">
+            <label>How do you want it?</label>
+            <div class="radio-row">
+              <label><input type="radio" name="method" value="Delivery" checked> Delivery</label>
+              <label><input type="radio" name="method" value="Pickup"> Pickup</label>
+            </div>
+          </div>
+          <div class="field" id="areaField">
+            <label for="area">Delivery area</label>
+            <select id="area">
+              <option value="Ekosodin" data-fee="700">Ekosodin, fee ₦700</option>
+              <option value="Ugbowo" data-fee="700">Ugbowo, fee ₦700</option>
+              <option value="GRA" data-fee="1200">GRA, fee ₦1,200</option>
+              <option value="Ring Road" data-fee="1000">Ring Road, fee ₦1,000</option>
+              <option value="Airport Road" data-fee="1500">Airport Road, fee ₦1,500</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="custName">Your name</label>
+            <input type="text" id="custName" placeholder="e.g. Blessing" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="custPhone">Phone number</label>
+            <input type="tel" id="custPhone" placeholder="e.g. 0803 000 0000" autocomplete="tel">
+          </div>
+          <div class="field" id="addressField">
+            <label for="custAddress">Delivery address</label>
+            <input type="text" id="custAddress" placeholder="House, street, nearest junction">
+          </div>
+          <div class="field">
+            <label for="custNotes">Notes for the kitchen</label>
+            <textarea id="custNotes" placeholder="Less pepper, extra plantain, no onions, anything we should know"></textarea>
+          </div>
+          <button class="btn btn-clay" type="submit" style="width:100%">Send order on WhatsApp</button>
+          <p style="color:var(--muted);margin:12px 0 0">Payment is by transfer or cash on delivery. We confirm in the WhatsApp chat first.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="catering">
+  <div class="wrap">
+    <h2 class="title">Catering for events</h2>
+    <p class="sub">Weddings, burials, birthdays, church programmes and office parties across Benin City. We cook, pack and serve, or deliver in warmers for your own servers.</p>
+    <div class="split">
+      <div class="card">
+        <h3>What catering covers</h3>
+        <p>Party jollof and fried rice in coolers, swallows with egusi, ogbono and ewedu, grilled chicken, beef, fish, small chops, zobo and Chapman. Tasting plate for two before you book, so you know exactly what your guests will eat.</p>
+        <p><strong>From ₦4,000 per guest</strong> for rice, protein and a drink. Final price depends on menu and guest count, confirmed in writing before the event.</p>
+        <p>Book at least five days ahead for 100 guests or more. Smaller events, two days is fine.</p>
+      </div>
+      <div class="card">
+        <h3>Ask for a catering quote</h3>
+        <form id="cateringForm">
+          <div class="field">
+            <label for="eventType">Event type</label>
+            <select id="eventType">
+              <option>Wedding</option><option>Birthday</option><option>Burial ceremony</option>
+              <option>Church programme</option><option>Office party</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guests">Number of guests</label>
+            <input type="number" id="guests" min="10" step="10" placeholder="e.g. 150">
+          </div>
+          <div class="field">
+            <label for="eventDate">Event date</label>
+            <input type="date" id="eventDate">
+          </div>
+          <div class="field">
+            <label for="budget">Budget range</label>
+            <select id="budget">
+              <option>Under ₦300,000</option><option>₦300,000 to ₦600,000</option>
+              <option>₦600,000 to ₦1,000,000</option><option>Above ₦1,000,000</option>
+              <option>Not sure yet, advise me</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="caterName">Your name</label>
+            <input type="text" id="caterName" placeholder="e.g. Mr Osaze">
+          </div>
+          <button class="btn btn-green" type="submit" style="width:100%">Send catering enquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="title">Why people order from us</h2>
+    <p class="sub">Small kitchen, steady standards. This is how we work every day.</p>
+    <div class="why-grid">
+      <div class="why"><h3>Cooked the same day</h3><p>Soups and rice are cooked fresh each morning. Yesterday's pot does not enter today's plate.</p></div>
+      <div class="why"><h3>Clean kitchen, sealed packs</h3><p>Food is packed hot in sealed plates and bags, so it reaches you the way it left the kitchen.</p></div>
+      <div class="why"><h3>Honest portions</h3><p>The portion in the photo description is the portion in the plate. Protein sizes are weighed, not guessed.</p></div>
+      <div class="why"><h3>Fast WhatsApp replies</h3><p>Orders are confirmed in minutes during opening hours, with a clear total before you pay anything.</p></div>
+      <div class="why"><h3>Riders who know Benin</h3><p>Our riders cover Ekosodin, Ugbowo, GRA, Ring Road and Airport Road daily, so food does not tour the city.</p></div>
+      <div class="why"><h3>Pepper your way</h3><p>Tell us mild, medium or proper pepper in the order notes. The kitchen reads every note.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <h2 class="title">What customers say</h2>
+    <p class="sub">Sample reviews for this demo. A real restaurant site carries reviews from its own customers here.</p>
+    <div class="why-grid">
+      <div class="quote"><p>"The amala was soft and the ewedu drew well. It tasted like the one my mother makes on Sundays. Delivery to Ekosodin took about 35 minutes."</p><footer>Sample review, customer in Ekosodin</footer></div>
+      <div class="quote"><p>"We ordered lunch packs for 25 staff in GRA. Every pack was hot, labelled, and the total matched what was agreed on WhatsApp."</p><footer>Sample review, office manager in GRA</footer></div>
+      <div class="quote"><p>"Their party jollof has that smoky bottom-pot taste. We booked them for my sister's introduction and guests asked for the caterer's number."</p><footer>Sample review, catering customer on Airport Road</footer></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <h2 class="title">Questions, answered</h2>
+    <p class="sub">Anything else, ask us on WhatsApp or call <a href="tel:+2349032338603">0903 233 8603</a>.</p>
+    <details><summary>How long does delivery take?</summary><p>Most orders reach you in 30 to 50 minutes, depending on your area and traffic. We give you a time estimate when we confirm your order on WhatsApp, and the rider calls when close.</p></details>
+    <details><summary>How do I pay?</summary><p>Bank transfer or cash on delivery. We confirm your total in the WhatsApp chat first, so there are no surprises at the door. For catering, a deposit confirms your date and the balance is paid on the event day.</p></details>
+    <details><summary>How much notice does catering need?</summary><p>Two days for small events under 50 guests, five days for 100 guests or more. December dates fill fast, so book early if your event is in the festive season.</p></details>
+    <details><summary>What about allergies and special diets?</summary><p>Tell us in the order notes. We can cook without crayfish, groundnut or pepper, and we label packs for events. Our kitchen handles fish, meat and groundnut daily, so if an allergy is severe, call us first so we can advise honestly.</p></details>
+    <details><summary>Do you sell palm wine?</summary><p>We do not serve alcohol. Instead we make fresh palm-fruit juice when in season, plus zobo, Chapman and fresh juices. They pair well with pepper soup and suya.</p></details>
+    <details><summary>Can I order ahead for pickup?</summary><p>Yes. Choose Pickup in the order form, send it on WhatsApp, and we will tell you when it will be ready at the counter. Most pickup orders are ready in 20 minutes.</p></details>
+  </div>
+</section>
+
+<section class="block alt" id="visit">
+  <div class="wrap">
+    <h2 class="title">Visit the kitchen</h2>
+    <p class="sub">Walk in for lunch, or order ahead and pick up without waiting.</p>
+    <div class="split">
+      <div class="card">
+        <h3>Pot and Palm Kitchen</h3>
+        <p>14 Ekosodin Road, opposite UNIBEN main gate,<br>Benin City, Edo State.</p>
+        <p><strong>Hours:</strong> Monday to Sunday, 8:00am to 10:00pm.<br>Last delivery order 9:30pm.</p>
+        <p><strong>Phone and WhatsApp:</strong> <a href="tel:+2349032338603">0903 233 8603</a></p>
+        <p>
+          <a class="btn btn-green" href="https://wa.me/2349032338603?text=Good%20day%20Pot%20and%20Palm%20Kitchen">Chat on WhatsApp</a>
+          <a class="btn btn-line" href="tel:+2349032338603">Tap to call</a>
+        </p>
+      </div>
+      <div class="mapbox" aria-label="Map placeholder">
+        <svg width="72" height="72" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 58S12 38 12 24a20 20 0 1 1 40 0c0 14-20 34-20 34z" fill="#a83a24"/><circle cx="32" cy="24" r="8" fill="#faf3e3"/></svg>
+        <strong>Map placeholder</strong>
+        <span>Ekosodin Road, opposite UNIBEN main gate, Benin City.<br>A live site embeds Google Maps here.</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pot and Palm logo"><rect width="64" height="64" rx="12" fill="#0f2e1f"/><path d="M14 32h36l-4 15a6 6 0 0 1-6 5H24a6 6 0 0 1-6-5z" fill="#c14a2e"/><rect x="12" y="28" width="40" height="5" rx="2.5" fill="#e8dcc0"/><path d="M32 27c0-9-7-11-14-13 7-3 14 2 14 9 0-7 7-12 14-9-7 2-14 4-14 13z" fill="#7fb069"/></svg>
+        <h3>Pot and Palm Kitchen</h3>
+        <p>Nigerian food cooked fresh in Benin City, delivered hot or ready for pickup.</p>
+      </div>
+      <div>
+        <h3>Order</h3>
+        <p><a href="#menu">Menu</a><br><a href="#specials">Weekend platters</a><br><a href="#catering">Catering</a><br><a href="#order">Your order</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>14 Ekosodin Road, Benin City<br>Open daily, 8:00am to 10:00pm<br><a href="tel:+2349032338603">0903 233 8603</a></p>
+      </div>
+    </div>
+    <p class="demo-note">Pot and Palm Kitchen is a fictional demo restaurant built by Promise Ugwuani to show what a restaurant website with menu and WhatsApp ordering can look like. Menu, prices and reviews are samples. Contact buttons on this demo reach Promise, the developer. Your restaurant gets its own name, menu, prices, photos and number.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <div class="summary" id="stickySummary">Your order is empty</div>
+  <a class="btn btn-clay" href="#order" id="stickyBtn">View order</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var WHATSAPP = "2349032338603";
+var MENU = [
+  {id:"party-jollof", name:"Party jollof rice with grilled chicken", cat:"Rice dishes", price:4500, spice:2, pop:true, desc:"Smoky firewood-style jollof, grilled chicken, fried plantain and salad.", art:"#f0d9a8"},
+  {id:"fried-rice", name:"Fried rice with beef", cat:"Rice dishes", price:3800, spice:1, pop:false, desc:"Seasoned fried rice with mixed vegetables, liver and tender beef.", art:"#dfe8c8"},
+  {id:"coconut-rice", name:"Coconut rice with fish", cat:"Rice dishes", price:4200, spice:2, pop:false, desc:"Rice cooked in coconut milk with smoked fish and scent leaf.", art:"#f3ead2"},
+  {id:"ofada", name:"Ofada rice with ayamase sauce", cat:"Rice dishes", price:5000, spice:3, pop:true, desc:"Local ofada rice under green pepper ayamase with assorted meat and egg.", art:"#e5d3ae"},
+  {id:"amala", name:"Amala with ewedu and gbegiri", cat:"Swallows and soups", price:3500, spice:2, pop:true, desc:"Soft amala, ewedu, gbegiri and stew with beef. Abula style.", art:"#e8dcc0"},
+  {id:"pounded-egusi", name:"Pounded yam with egusi", cat:"Swallows and soups", price:4800, spice:2, pop:true, desc:"Smooth pounded yam with rich egusi, stockfish and goat meat.", art:"#f0e3c0"},
+  {id:"eba-ogbono", name:"Eba with ogbono soup", cat:"Swallows and soups", price:3600, spice:2, pop:false, desc:"Garri eba with draw ogbono soup, okra and assorted meat.", art:"#e2e4c4"},
+  {id:"banga", name:"Starch with banga soup", cat:"Swallows and soups", price:4600, spice:2, pop:false, desc:"Delta-style starch with palm fruit banga soup and fresh fish.", art:"#f2d7b8"},
+  {id:"suya", name:"Beef suya, large wrap", cat:"Grills and suya", price:3000, spice:3, pop:true, desc:"Char-grilled beef suya with yaji spice, onions, cabbage and cucumber.", art:"#eec9b8"},
+  {id:"grilled-fish", name:"Grilled croaker fish", cat:"Grills and suya", price:7500, spice:2, pop:false, desc:"Whole croaker grilled with pepper sauce, served with plantain or chips.", art:"#d8e2d0"},
+  {id:"asun", name:"Asun, spicy goat meat", cat:"Grills and suya", price:4500, spice:3, pop:true, desc:"Smoky chopped goat meat tossed in hot pepper and onions.", art:"#e9c4a8"},
+  {id:"pepper-soup", name:"Goat meat pepper soup", cat:"Grills and suya", price:4000, spice:3, pop:false, desc:"Hot, herby pepper soup with goat meat. Good for rainy evenings.", art:"#f0dcc4"},
+  {id:"moi-moi", name:"Moi moi with egg", cat:"Small chops", price:1200, spice:1, pop:false, desc:"Steamed bean pudding with egg and fish, wrapped the local way.", art:"#f3e2b3"},
+  {id:"akara", name:"Akara, six pieces", cat:"Small chops", price:1000, spice:1, pop:false, desc:"Crisp bean cakes, fried to order. Pairs well with pap or bread.", art:"#eed9ae"},
+  {id:"puff-puff", name:"Puff puff, ten pieces", cat:"Small chops", price:1000, spice:0, pop:true, desc:"Soft, golden puff puff with a hint of nutmeg.", art:"#f5e3bc"},
+  {id:"small-chops-pack", name:"Small chops party pack", cat:"Small chops", price:6500, spice:1, pop:false, desc:"Samosa, spring rolls, puff puff, mosa and peppered chicken for sharing.", art:"#ecd8c2"},
+  {id:"zobo", name:"Zobo, chilled 50cl", cat:"Drinks", price:800, spice:0, pop:true, desc:"Hibiscus drink brewed with ginger, pineapple and cloves.", art:"#e8c8d0"},
+  {id:"chapman", name:"Chapman, 50cl", cat:"Drinks", price:1500, spice:0, pop:false, desc:"Classic Chapman with cucumber, orange and bitters, no alcohol.", art:"#f2cf9e"},
+  {id:"fresh-juice", name:"Fresh pineapple and ginger juice", cat:"Drinks", price:1500, spice:0, pop:false, desc:"Pressed fresh daily, no added sugar unless you ask.", art:"#f5e0a0"},
+  {id:"palm-juice", name:"Fresh palm fruit juice", cat:"Drinks", price:1200, spice:0, pop:false, desc:"Sweet palm fruit juice in season. We do not serve palm wine or alcohol.", art:"#efe6cc"},
+  {id:"family-platter", name:"Weekend family platter", cat:"Grills and suya", price:28000, spice:2, pop:false, desc:"Jollof tray, grilled chicken, asun, plantain, moi moi and zobo. Feeds four to five.", art:"#e5d8b8"}
+];
+var CATS = ["All", "Rice dishes", "Swallows and soups", "Grills and suya", "Small chops", "Drinks"];
+var cart = {};
+var activeCat = "All";
+
+function naira(n){ return "₦" + n.toLocaleString("en-NG"); }
+function byId(id){ for (var i=0;i<MENU.length;i++){ if (MENU[i].id===id) return MENU[i]; } return null; }
+function spiceText(s){
+  if (s===0) return "No pepper";
+  var dots = ""; for (var i=0;i<s;i++){ dots += "●"; }
+  var label = s===1 ? "Mild" : (s===2 ? "Medium pepper" : "Proper pepper");
+  return label + ' <b aria-hidden="true">' + dots + "</b>";
+}
+function dishArt(color){
+  return '<svg viewBox="0 0 96 80" aria-hidden="true"><ellipse cx="48" cy="58" rx="38" ry="10" fill="#ffffff" opacity="0.65"/><path d="M18 44h60l-6 14a8 8 0 0 1-7 5H31a8 8 0 0 1-7-5z" fill="#a83a24"/><ellipse cx="48" cy="44" rx="30" ry="6" fill="' + color + '"/><path d="M38 34c0-6 5-6 5-12M52 34c0-6 5-6 5-12" stroke="#1e5a3c" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
+}
+function renderTabs(){
+  var box = document.getElementById("tabs"); box.innerHTML = "";
+  CATS.forEach(function(c){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "tab"; b.textContent = c;
+    b.setAttribute("aria-pressed", c===activeCat ? "true" : "false");
+    b.addEventListener("click", function(){ activeCat = c; renderTabs(); renderMenu(); });
+    box.appendChild(b);
+  });
+}
+function renderMenu(){
+  var q = document.getElementById("search").value.trim().toLowerCase();
+  var grid = document.getElementById("menuGrid"); grid.innerHTML = "";
+  var shown = 0;
+  MENU.forEach(function(item){
+    if (activeCat !== "All" && item.cat !== activeCat) return;
+    if (q && (item.name + " " + item.desc + " " + item.cat).toLowerCase().indexOf(q) === -1) return;
+    shown++;
+    var card = document.createElement("article"); card.className = "dish";
+    card.innerHTML =
+      '<div class="dish-art" style="background:' + item.art + '">' + dishArt(item.art) + "</div>" +
+      (item.pop ? '<span class="pop">Popular</span>' : "") +
+      "<h3>" + item.name + "</h3><p>" + item.desc + "</p>" +
+      '<div class="dish-meta"><span class="price">' + naira(item.price) + '</span><span class="spice">' + spiceText(item.spice) + "</span></div>" +
+      '<button class="add-btn" type="button" data-add="' + item.id + '">Add to order</button>';
+    grid.appendChild(card);
+  });
+  document.getElementById("menuEmpty").hidden = shown !== 0;
+  bindAddButtons(grid);
+}
+function toast(msg){
+  var t = document.getElementById("toast"); t.textContent = msg; t.className = "toast show";
+  setTimeout(function(){ t.className = "toast"; }, 2200);
+}
+function addToCart(id){
+  cart[id] = (cart[id] || 0) + 1;
+  renderCart();
+  var item = byId(id);
+  toast(item.name + " added. " + cartCount() + " item(s) in your order.");
+}
+function bindAddButtons(scope){
+  var btns = (scope || document).querySelectorAll("[data-add]");
+  for (var i=0;i<btns.length;i++){
+    if (btns[i].getAttribute("data-bound")) continue;
+    btns[i].setAttribute("data-bound", "1");
+    btns[i].addEventListener("click", function(){ addToCart(this.getAttribute("data-add")); });
+  }
+}
+function cartCount(){ var n=0; for (var k in cart){ n += cart[k]; } return n; }
+function cartSubtotal(){ var s=0; for (var k in cart){ s += byId(k).price * cart[k]; } return s; }
+function deliveryFee(){
+  var method = document.querySelector('input[name="method"]:checked').value;
+  if (method === "Pickup" || cartCount() === 0) return 0;
+  var sel = document.getElementById("area");
+  return parseInt(sel.options[sel.selectedIndex].getAttribute("data-fee"), 10);
+}
+function renderCart(){
+  var box = document.getElementById("cartLines"); box.innerHTML = "";
+  var ids = Object.keys(cart);
+  document.getElementById("cartEmpty").hidden = ids.length !== 0;
+  ids.forEach(function(id){
+    var item = byId(id); var qty = cart[id];
+    var row = document.createElement("div"); row.className = "cart-line";
+    row.innerHTML =
+      '<div><div class="name">' + item.name + '</div><div class="unit">' + naira(item.price) + ' each</div>' +
+      '<button class="remove" type="button" data-remove="' + id + '">Remove</button></div>' +
+      '<div><div class="qty"><button type="button" data-dec="' + id + '" aria-label="Reduce quantity">−</button>' +
+      "<output>" + qty + '</output><button type="button" data-inc="' + id + '" aria-label="Increase quantity">+</button></div>' +
+      '<div class="line-total">' + naira(item.price * qty) + "</div></div>";
+    box.appendChild(row);
+  });
+  var sub = cartSubtotal(); var fee = deliveryFee();
+  document.getElementById("subTotal").textContent = naira(sub);
+  document.getElementById("feeTotal").textContent = naira(fee);
+  document.getElementById("grandTotal").textContent = naira(sub + fee);
+  var n = cartCount();
+  document.getElementById("stickySummary").innerHTML = n === 0
+    ? "Your order is empty"
+    : n + " item(s) in your order, total <span>" + naira(sub + fee) + "</span>";
+  document.getElementById("stickyBtn").textContent = n === 0 ? "See the menu" : "View order";
+  document.getElementById("stickyBtn").href = n === 0 ? "#menu" : "#order";
+  box.querySelectorAll("[data-inc]").forEach(function(b){ b.addEventListener("click", function(){ cart[b.getAttribute("data-inc")]++; renderCart(); }); });
+  box.querySelectorAll("[data-dec]").forEach(function(b){ b.addEventListener("click", function(){
+    var id = b.getAttribute("data-dec"); cart[id]--; if (cart[id] <= 0) delete cart[id]; renderCart();
+  }); });
+  box.querySelectorAll("[data-remove]").forEach(function(b){ b.addEventListener("click", function(){ delete cart[b.getAttribute("data-remove")]; renderCart(); }); });
+}
+function syncMethod(){
+  var method = document.querySelector('input[name="method"]:checked').value;
+  var delivery = method === "Delivery";
+  document.getElementById("areaField").style.display = delivery ? "" : "none";
+  document.getElementById("addressField").style.display = delivery ? "" : "none";
+  renderCart();
+}
+document.getElementById("search").addEventListener("input", renderMenu);
+document.getElementById("area").addEventListener("change", renderCart);
+document.querySelectorAll('input[name="method"]').forEach(function(r){ r.addEventListener("change", syncMethod); });
+document.getElementById("orderForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  if (cartCount() === 0){ toast("Add at least one item from the menu first."); document.getElementById("menu").scrollIntoView(); return; }
+  var method = document.querySelector('input[name="method"]:checked').value;
+  var name = document.getElementById("custName").value.trim();
+  var phone = document.getElementById("custPhone").value.trim();
+  var address = document.getElementById("custAddress").value.trim();
+  var notes = document.getElementById("custNotes").value.trim();
+  var area = document.getElementById("area").value;
+  if (!name){ toast("Please add your name so we know whose order it is."); return; }
+  if (method === "Delivery" && !address){ toast("Please add your delivery address."); return; }
+  var lines = ["Good day Pot and Palm Kitchen, I want to order:"];
+  Object.keys(cart).forEach(function(id){
+    var item = byId(id);
+    lines.push(cart[id] + " x " + item.name + " — " + naira(item.price * cart[id]));
+  });
+  lines.push("Subtotal: " + naira(cartSubtotal()));
+  if (method === "Delivery"){
+    lines.push("Delivery to " + area + ": " + naira(deliveryFee()));
+    lines.push("Address: " + address);
+  } else {
+    lines.push("Pickup from the kitchen.");
+  }
+  lines.push("Total: " + naira(cartSubtotal() + deliveryFee()));
+  lines.push("Name: " + name);
+  if (phone) lines.push("Phone: " + phone);
+  if (notes) lines.push("Notes: " + notes);
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+document.getElementById("cateringForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var lines = ["Good day Pot and Palm Kitchen, I want a catering quote:"];
+  lines.push("Event: " + document.getElementById("eventType").value);
+  var guests = document.getElementById("guests").value;
+  if (guests) lines.push("Guests: " + guests);
+  var date = document.getElementById("eventDate").value;
+  if (date) lines.push("Date: " + date);
+  lines.push("Budget: " + document.getElementById("budget").value);
+  var name = document.getElementById("caterName").value.trim();
+  if (name) lines.push("Name: " + name);
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+renderTabs();
+renderMenu();
+bindAddButtons(document);
+syncMethod();
+</script>
+</body>
+</html>
