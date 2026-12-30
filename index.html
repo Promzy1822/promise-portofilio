@@ -389,28 +389,28 @@
         <h3>One-page business site</h3>
         <p class="tagline">Salons, restaurants, shops</p>
         <p>Services and prices, photos, hours, map, tap-to-call and a WhatsApp button.</p>
-        <div class="mini-stats"><span><b>₦50,000–80,000</b> starting price</span></div>
+        <div class="mini-stats"><span><b>Mobile-first</b> and WhatsApp ready</span></div>
       </div>
       <div class="project-card">
         <h3>School, church or company site</h3>
         <p class="tagline">About five pages</p>
         <p>Admissions or services, gallery, notices, contact pages parents and members can trust.</p>
-        <div class="mini-stats"><span><b>₦100,000–150,000</b> starting price</span></div>
+        <div class="mini-stats"><span><b>Admissions</b> and contact ready</span></div>
       </div>
       <div class="project-card">
         <h3>Catalogue shop</h3>
         <p class="tagline">Order on WhatsApp</p>
         <p>Products with naira prices and a cart that sends the order to your WhatsApp, written out clearly.</p>
-        <div class="mini-stats"><span><b>₦120,000–200,000</b> starting price</span></div>
+        <div class="mini-stats"><span><b>WhatsApp</b> ordering built in</span></div>
       </div>
       <div class="project-card">
         <h3>Care plan</h3>
         <p class="tagline">After launch</p>
-        <p>Updates, backups and small changes handled for you each month. Records and dashboard systems, like the church reporting system above, are quoted separately.</p>
-        <div class="mini-stats"><span><b>₦10,000–20,000</b> per month</span></div>
+        <p>Updates, backups and small changes handled for you each month. Records and dashboard systems, like the church reporting system above, are scoped separately.</p>
+        <div class="mini-stats"><span><b>Monthly</b> updates and support</span></div>
       </div>
     </div>
-    <p class="section-sub" style="margin-top:24px">Prices are starting prices while I take on my first freelance clients. Domain and hosting are separate and stay in your name. Half to start, half when your site is live. I show you a preview with your own business name before you commit.</p>
+    <p class="section-sub" style="margin-top:24px">Tell me what your business needs and I will recommend the right option for your project. Domain and hosting stay in your name, and I show you a preview with your own business name before you commit.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="https://wa.me/2349032338603?text=Good%20day%20Promise%2C%20I%20need%20a%20website%20for%20my%20business">Chat on WhatsApp</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/kelechi-ugwuani-86a6a629a/" target="_blank" rel="noopener">Message me on LinkedIn</a>
@@ -466,6 +466,20 @@
     <p class="section-sub"></p>
     <div class="entry">
       <div class="entry-head">
+        <span class="entry-title">AI Tools &amp; AI-Assisted Product Development</span>
+        <span class="entry-date">Ongoing</span>
+      </div>
+      <div class="entry-sub">Companion, Naija Gist and freelance web work</div>
+      <p>
+        I use AI tools as part of my everyday development workflow — for planning products,
+        writing and reviewing code, debugging, research, content workflows and automation —
+        then test and refine the output myself before anything goes live. I integrated the
+        Groq AI API into Companion for syllabus-grounded AI tutoring, and I use AI-assisted
+        workflows to research, draft and check stories for Naija Gist under a two-source rule.
+      </p>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
         <span class="entry-title">Computer Specialist &amp; IT Support Technician</span>
         <span class="entry-date">Jan 2023 — Present</span>
       </div>
@@ -505,6 +519,18 @@
         <span class="tag">CSS</span>
         <span class="tag">Git</span>
         <span class="tag">Supabase</span>
+      </div>
+    </div>
+    <div class="tag-group">
+      <div class="tag-label">AI Tools</div>
+      <div class="tags">
+        <span class="tag hot">Groq API</span>
+        <span class="tag hot">LLM Integration</span>
+        <span class="tag hot">Prompt Engineering</span>
+        <span class="tag">AI-Assisted Coding</span>
+        <span class="tag">AI Debugging</span>
+        <span class="tag">AI Content Workflows</span>
+        <span class="tag">AI Automation</span>
       </div>
     </div>
     <div class="tag-group">
@@ -592,7 +618,7 @@
   var histIdx = -1;
   var booting = true;
 
-  var COMMANDS = ['help','whoami','about','projects','companion','quiz','frsc','naija','dclm','church','services','demos','skills','experience','education','certs','contact','open','email','ls','date','echo','clear','sudo'];
+  var COMMANDS = ['help','whoami','about','projects','companion','quiz','frsc','naija','dclm','church','services','demos','skills','ai','experience','education','certs','contact','open','email','ls','date','echo','clear','sudo'];
 
   function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function line(html, cls){
@@ -620,7 +646,8 @@
     line('  <span class="t-accent">experience</span>    work history');
     line('  <span class="t-accent">education</span>     school');
     line('  <span class="t-accent">certs</span>         certifications');
-    line('  <span class="t-accent">services</span>      freelance websites and starting prices');
+    line('  <span class="t-accent">services</span>      freelance websites');
+    line('  <span class="t-accent">ai</span>            experience using AI tools');
     line('  <span class="t-accent">demos</span>         school, salon, shop and car dealer demo sites');
     line('  <span class="t-accent">dclm</span>          church attendance and offerings system');
     line('  <span class="t-accent">contact</span>       how to reach me');
@@ -680,11 +707,14 @@
   }
   function printSkills(){
     line('<span class="t-bold">Development</span> — Next.js, TypeScript, Python, JavaScript, HTML, CSS, Git, Supabase');
+    line('<span class="t-bold">AI Tools</span> — Groq API, LLM integration, prompt engineering, AI-assisted coding and debugging');
     line('<span class="t-bold">IT Operations</span> — Troubleshooting, OS Installation, LAN Setup, Data Recovery');
     line('<span class="t-bold">Security</span> — Threat Analysis, Vulnerability Assessment, Risk Management');
     line('  Incident Response, Network Security, SIEM, IDS/IPS, NIST, CIA Triad');
   }
   function printExperience(){
+    line('<span class="t-bold">AI Tools &amp; AI-Assisted Product Development</span> — Ongoing');
+    line('  Groq AI tutoring in Companion; AI-assisted research, drafting and checking for Naija Gist.');
     line('<span class="t-bold">Computer Specialist &amp; IT Support Technician</span> — Jan 2023 — Present');
     line('  Self-Employed / Community IT Services, Benin City');
     line('<span class="t-bold">IT Support Volunteer — Church Technology Coordinator</span> — Jan 2024 — Present');
@@ -703,13 +733,20 @@
     line('  Digital Literacy Certificate — EdoJobs — <span class="t-accent">Issued 2023</span>');
   }
   function printServices(){
-    line('<span class="t-bold">Freelance websites</span> — starting prices');
-    line('  One-page business site        ₦50,000–80,000');
-    line('  School / church / company     ₦100,000–150,000');
-    line('  Catalogue shop, WhatsApp      ₦120,000–200,000');
-    line('  Care plan                     ₦10,000–20,000/month');
-    line('Half to start, half at launch. Domain and hosting separate.');
+    line('<span class="t-bold">Freelance websites</span>');
+    line('  One-page business site');
+    line('  School / church / company site');
+    line('  Catalogue shop with WhatsApp ordering');
+    line('  Care plan — monthly updates and support');
+    line('Tell me what your business needs and I will recommend the right option.');
     line('Scroll to <span class="t-accent">Services</span> or type <span class="t-accent">demos</span>.');
+  }
+  function printAI(){
+    line('<span class="t-bold">Experience using AI tools</span>');
+    line('  Groq API and LLM integration — AI tutoring in Companion');
+    line('  Prompt engineering for syllabus-grounded answers');
+    line('  AI-assisted coding, debugging, research and automation');
+    line('  AI content workflows for Naija Gist, checked against sources');
   }
   function printDemos(){
     line('<span class="t-bold">Demo sites</span>');
@@ -767,6 +804,7 @@
       case 'education': printEducation(); break;
       case 'certs': case 'certifications': printCerts(); break;
       case 'services': printServices(); break;
+      case 'ai': printAI(); break;
       case 'demos': printDemos(); break;
       case 'dclm': case 'church': printDclm(); break;
       case 'naija': printNaija(); break;
