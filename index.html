@@ -80,9 +80,15 @@
   .term-body{
     padding:20px 20px 16px; font-family:var(--mono); font-size:14px; line-height:1.75;
     min-height:380px; max-height:460px; overflow-y:auto; cursor:text;
+    overscroll-behavior:contain; scrollbar-gutter:stable;
+    scrollbar-width:auto; scrollbar-color:var(--accent-dim) #141A1D;
+    -webkit-overflow-scrolling:touch; touch-action:pan-y;
   }
-  .term-body::-webkit-scrollbar{width:8px;}
-  .term-body::-webkit-scrollbar-thumb{background:var(--rule); border-radius:4px;}
+  .term-body::-webkit-scrollbar{width:14px;}
+  .term-body::-webkit-scrollbar-track{background:#141A1D; border-left:1px solid var(--rule-soft);}
+  .term-body::-webkit-scrollbar-thumb{background:var(--accent-dim); border-radius:7px; border:3px solid #141A1D; min-height:48px;}
+  .term-body::-webkit-scrollbar-thumb:hover{background:var(--accent);}
+  .term-body::-webkit-scrollbar-thumb:active{background:var(--accent);}
   .t-line{white-space:pre-wrap; word-break:break-word;}
   .t-prompt{color:var(--accent); font-weight:600;}
   .t-cmd{color:var(--text); font-weight:600;}
@@ -929,12 +935,36 @@
     }
   });
 
-  document.getElementById('term-body').addEventListener('click', function(){ input.focus(); });
+  function focusInput(){
+    try { input.focus({preventScroll:true}); } catch(e){ input.focus(); }
+  }
+  var scrollbarPress = false;
+  body.addEventListener('mousedown', function(e){
+    /* clientWidth excludes the scrollbar, so a press beyond it is on the scrollbar itself */
+    scrollbarPress = e.offsetX > body.clientWidth;
+  });
+  body.addEventListener('click', function(e){
+    if(scrollbarPress || e.offsetX > body.clientWidth){ scrollbarPress = false; return; }
+    if(e.target !== input){ focusInput(); }
+  });
+  body.addEventListener('wheel', function(e){
+    var delta = e.deltaY;
+    if(e.deltaMode === 1){ delta *= 16; }
+    else if(e.deltaMode === 2){ delta *= body.clientHeight; }
+    var max = body.scrollHeight - body.clientHeight;
+    if(max <= 0){ return; }
+    var canScroll = (delta < 0 && body.scrollTop > 0) || (delta > 0 && body.scrollTop < max);
+    if(canScroll){
+      e.preventDefault();
+      body.scrollTop = Math.max(0, Math.min(max, body.scrollTop + delta));
+    }
+    /* at the top/bottom edge, let the page scroll instead of trapping the wheel */
+  }, {passive:false});
   document.querySelectorAll('.chip').forEach(function(chip){
     chip.addEventListener('click', function(){
       var cmd = chip.getAttribute('data-cmd');
       if(!booting){ run(cmd); }
-      input.focus();
+      focusInput();
     });
   });
 
